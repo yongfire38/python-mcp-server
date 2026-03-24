@@ -109,12 +109,7 @@ uv sync
 uv run mcp dev server.py
 ```
 
-브라우저에서 Inspector UI가 열리면:
-- Transport Type: `STDIO`
-- Command: `python`
-- Arguments: `server.py`
-
-으로 설정 후 Connect.
+브라우저에서 Inspector UI가 자동으로 열립니다. 기본값 그대로 Connect 버튼을 누르면 됩니다.
 
 상단 **Tools** 탭에서 `search_products`, `update_stock` 을 직접 호출해볼 수 있습니다.
 
