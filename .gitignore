@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[oc]
+*.egg-info
+build/
+dist/
+wheels/
+
+# Virtual environments
+.venv/
+
+# uv
+.python-version
+
+# SQLite DB (init_db.sql로 재생성 가능)
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
